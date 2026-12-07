@@ -94,20 +94,33 @@ These results represent validation performance. No independent external test dat
 
 This repository currently provides the classification notebooks. The original microscopy image dataset is not included.
 
+
 ## Citation
 
-If you use this code or refer to this research in your work, please cite:
+If you use this work or its implementation in your research, please cite the following publication:
+
+P. G. Garibian, V. V. Rubleva, A. A. Burlakov, V. V. Valeyev, A. S. Kasatkina, and V. O. Kirova,
+"Application of modern mathematical methods for species discrimination in the water fleas (Cladocera: Branchiopoda): case of Bosmina (Bosmina) longirostris (O.F. Müller, 1776) from Europe and Sakhalin Island,"
+*Ecologica Montenegrina*, vol. 100, pp. 126–137, 2026.
+
+- **Paper:** [Ecologica Montenegrina](https://doi.org/10.37828/em.2026.100.4)
+- **DOI:** [10.37828/em.2026.100.4](https://doi.org/10.37828/em.2026.100.4)
+
+### BibTeX
 
 ```bibtex
 @article{garibian2026bosmina,
-  title={Application of modern mathematical methods for species discrimination in the water fleas (Cladocera: Branchiopoda): case of Bosmina (Bosmina) longirostris (O.F. Müller, 1776) from Europe and Sakhalin Island},
-  author={Garibian, Petr G. and Rubleva, Vitaliia V. and Burlakov, Aleksei A. and Valeyev, Vladimir V. and Kasatkina, Anna S. and Kirova, Valeriya O.},
-  journal={Ecologica Montenegrina},
-  volume={100},
-  pages={126--137},
-  year={2026},
-  doi={10.37828/em.2026.100.4}
+  author  = {Garibian, Petr G. and Rubleva, Vitaliia V. and Burlakov, Aleksei A. and Valeyev, Vladimir V. and Kasatkina, Anna S. and Kirova, Valeriya O.},
+  title   = {Application of modern mathematical methods for species discrimination in the water fleas ({Cladocera}: {Branchiopoda}): case of {Bosmina (Bosmina) longirostris} (O.F. Müller, 1776) from Europe and Sakhalin Island},
+  journal = {Ecologica Montenegrina},
+  volume  = {100},
+  pages   = {126--137},
+  year    = {2026},
+  doi     = {10.37828/em.2026.100.4},
+  url     = {https://doi.org/10.37828/em.2026.100.4}
 }
+```
+
 ```
 
 ## Acknowledgments
