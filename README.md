@@ -1,5 +1,8 @@
 
-> **Data Availability Update (December 8, 2026):** We plan to deposit the microscopy image dataset in the BioImage Archive within the next few days. The dataset access link and its DOI will be added to this repository as soon as they become available.
+> **Data Availability:** The microscopy image dataset is publicly available in the BioImage Archive.
+>
+> - **Dataset:** [BioImage Archive — S-BIAD4602](https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD4602)
+> - **DOI:** [10.6019/S-BIAD4602](https://doi.org/10.6019/S-BIAD4602)
 
 
 # Bosmina Longirostris Classification
@@ -109,6 +112,15 @@ P. G. Garibian, V. V. Rubleva, A. A. Burlakov, V. V. Valeyev, A. S. Kasatkina, a
 - **Paper:** [Ecologica Montenegrina](https://doi.org/10.37828/em.2026.100.4)
 - **DOI:** [10.37828/em.2026.100.4](https://doi.org/10.37828/em.2026.100.4)
 
+### Dataset
+
+The microscopy image dataset associated with this study is publicly available in the BioImage Archive.
+
+- **Repository:** BioImage Archive (EMBL-EBI)
+- **Accession number:** S-BIAD4602
+- **Dataset:** [S-BIAD4602](https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD4602)
+- **DOI:** [10.6019/S-BIAD4602](https://doi.org/10.6019/S-BIAD4602)
+
 ### BibTeX
 
 ```bibtex
@@ -121,6 +133,21 @@ P. G. Garibian, V. V. Rubleva, A. A. Burlakov, V. V. Valeyev, A. S. Kasatkina, a
   year    = {2026},
   doi     = {10.37828/em.2026.100.4},
   url     = {https://doi.org/10.37828/em.2026.100.4}
+}
+```
+
+#### Dataset
+
+```bibtex
+@misc{bosmina2026dataset,
+  author       = {AUTHOR_LIST},
+  title        = {DATASET_TITLE},
+  year         = {2026},
+  publisher    = {BioImage Archive, EMBL-EBI},
+  doi          = {10.6019/S-BIAD4602},
+  url          = {https://doi.org/10.6019/S-BIAD4602},
+  howpublished = {BioImage Archive},
+  note         = {Dataset, accession number S-BIAD4602}
 }
 ```
 
